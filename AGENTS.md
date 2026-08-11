@@ -1,5 +1,8 @@
 # Quest Testbed Agent Guide
 
+This repository is legacy and read-only. Make implementation changes in
+`machine-control/platforms/quest`; this checkout retains original history.
+
 This repository owns project-neutral control of physical Meta Quest headsets
 over ADB. Keep builds, application-specific assets and arguments, host XR
 runtimes, readiness markers, performance policy, and acceptance assertions in

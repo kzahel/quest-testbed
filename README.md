@@ -1,5 +1,11 @@
 # Quest Testbed
 
+> **Legacy source archive:** Canonical development moved to
+> [`machine-control/platforms/quest`](https://github.com/kzahel/machine-control/tree/main/platforms/quest).
+> This history was imported by `machine-control` commit `1b203a0`; do not make
+> implementation changes here. This repository may later become a generated
+> focused distribution.
+
 `quest-testbed` is a project-neutral CLI for diagnosing and safely driving a
 physical Meta Quest over Android Debug Bridge. It selects an authorized Quest,
 reports device and battery state, installs and launches already-built APKs,
